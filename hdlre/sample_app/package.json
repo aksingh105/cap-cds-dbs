@@ -1,0 +1,60 @@
+{
+  "name": "hdlre-sample-app",
+  "version": "1.0.0",
+  "description": "Sample CAP application demonstrating HDLRE (SAP IQ) database integration",
+  "private": true,
+  "license": "Apache-2.0",
+  "scripts": {
+    "start": "cds serve",
+    "watch": "cds watch",
+    "deploy": "node deploy.js",
+    "build": "cds build",
+    "test": "jest",
+    "test:integration": "node integration-test.js",
+    "test:e2e": "node test-end-to-end.js"
+  },
+  "dependencies": {
+    "@sap/cds": "^9",
+    "@cap-js/hdlre": "file:..",
+    "express": "^4"
+  },
+  "devDependencies": {
+    "jest": "^29",
+    "supertest": "^6"
+  },
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "hdlre",
+        "impl": "@cap-js/hdlre",
+        "[production]": {
+          "credentials": {
+            "host": "${env:HDLRE_HOST}",
+            "port": "${env:HDLRE_PORT}",
+            "uid": "${env:HDLRE_USER}",
+            "pwd": "${env:HDLRE_PASSWORD}",
+            "dbn": "${env:HDLRE_DATABASE}"
+          }
+        },
+        "[development]": {
+          "credentials": {
+            "host": "${env:HDLRE_HOST}",
+            "port": "${env:HDLRE_PORT}",
+            "uid": "${env:HDLRE_USER}",
+            "pwd": "${env:HDLRE_PASSWORD}",
+            "dbn": "${env:HDLRE_DATABASE}"
+          }
+        }
+      }
+    },
+    "sql": {
+      "dialect": "hana"
+    },
+    "fiori": {
+      "lean_draft": true
+    }
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

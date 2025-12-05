@@ -7,14 +7,15 @@
     "db-service",
     "sqlite",
     "postgres",
-    "hana"
+    "hana",
+    "hdlre"
   ],
   "devDependencies": {
     "@cap-js/cds-test": ">=0.2.0",
     "axios": "^1"
   },
   "scripts": {
-    "test": "npm t -w db-service -w sqlite",
+    "test": "npm t -w db-service -w sqlite -w hdlre",
     "lint": "npx eslint ."
   },
   "license": "Apache-2.0"

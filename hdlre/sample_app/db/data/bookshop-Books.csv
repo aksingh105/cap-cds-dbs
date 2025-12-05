@@ -1,0 +1,6 @@
+ID;title;descr;author_ID;genre_ID;stock;price;currency_code
+abed2f7a-c50e-4bc6-afb4-9cba5a9b4262;Wuthering Heights;A classic novel of passion and revenge;101;1;12;11.11;USD
+f01c4eec-4e4b-4f89-a5f2-2d5e3c8e0e0c;Jane Eyre;A novel about a young governess;102;1;15;12.34;USD
+9d7e4c0e-7f9e-4e9e-9e8e-7c6e5e4e3e2e;The Raven;A narrative poem of mystery;103;1;8;9.99;USD
+b3d5e6f7-8a9b-4c5d-6e7f-8a9b0c1d2e3f;Robin Hood;Tales of the legendary outlaw;104;1;20;10.50;USD
+c4e6f8a0-2b4d-6e8f-0a2c-4e6f8a0b2d4e;The Silent Twins;Biography of June and Jennifer Gibbons;105;4;5;14.99;USD
