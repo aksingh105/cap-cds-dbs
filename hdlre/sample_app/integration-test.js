@@ -52,7 +52,7 @@ async function integrationTest() {
     
     // Load the plugin explicitly
     try {
-      require('./index.js')
+      require('@cap-js/hdlre')
       console.log('✅ HDLRE plugin loaded')
     } catch (pluginError) {
       console.error('❌ Plugin loading failed:', pluginError.message)
@@ -298,11 +298,11 @@ async function integrationTest() {
       // 10. CLEANUP
       console.log('\n🧹 Cleaning up test table...')
       const dropTableSQL = `DROP TABLE ${tableName}`
-      /*await withTimeout(
+      await withTimeout(
         db.run(dropTableSQL),
         10000,
         'DROP TABLE operation'
-      )*/
+      )
       console.log(`✅ Test table '${tableName}' dropped successfully`)
       
     } catch (queryError) {
